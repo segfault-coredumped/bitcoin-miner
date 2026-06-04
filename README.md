@@ -7,7 +7,7 @@ It demonstrates brute-force search and cryptographic hashing using the OpenSSL E
 
 ___
 
-# Features
+### Features
 - SHA-256 hashing via OpenSSL EVP API
 - Proof-of-work style difficulty control (`n` leading zero bits)
 - ASCII keyspace (0-9, A-Z, a-z)
@@ -15,12 +15,12 @@ ___
 - Bit-level hash verification
 ___
 
-# Build
+### Build
 `gcc miner.c -o miner -lcrypto`
 
 ___
 
-# Usage
+### Usage
 `./miner <n>`
 
 Example:
